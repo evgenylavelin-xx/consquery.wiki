@@ -13,3 +13,14 @@
 * [и пр.](https://infostart.ru/public/14183/)
 ## Демонстрация функционала
 [группа на infostart](http://infostart.ru/community/groups/982/blog/)
+
+## [Помощь проекту](https://money.yandex.ru/to/41001524970245/123)
+![](http://files.radioma.org/fundrising2.png)
+
+
+
+
+
+
+
+
