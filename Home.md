@@ -11,9 +11,8 @@
 * запуск обработки из конфигуратора для отладки запроса с параметрами
 * загрузка данных из буфера
 * [и пр.](https://infostart.ru/public/14183/)
-## Демонстрация функционала
-[группа на infostart](http://infostart.ru/community/groups/982/blog/)
-
+## [Демонстрация функционала обработки](http://infostart.ru/community/groups/982/blog/)
+## [Видео "Как скачать consquery.epf c github"](https://youtu.be/NxvWigrtdE4)
 ## [Помощь проекту](https://money.yandex.ru/to/41001524970245/123)
 ![](http://files.radioma.org/fundrising2.png)
 
